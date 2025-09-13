@@ -1,0 +1,41 @@
+{
+  "network": "localhost",
+  "chainId": "1337",
+  "proxyAddress": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+  "implementationAddress": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6",
+  "adminAddress": "0x0000000000000000000000000000000000000000",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "deploymentTx": "0x24fc822a21268a1b875a002307db84c363bab20a0a663215a3a09c9e57c5144f",
+  "blockNumber": 3,
+  "timestamp": "2025-09-11T01:13:14.131Z",
+  "contractType": "upgradeable",
+  "upgradeKind": "uups",
+  "tokenInfo": {
+    "name": "MyToken",
+    "symbol": "MTK",
+    "decimals": 18,
+    "initialSupply": 1000000,
+    "totalSupply": "1000000.0"
+  },
+  "version": "2.0.0",
+  "multiSigWallet": {
+    "address": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+    "owners": [
+      "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+      "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+    ],
+    "requiredConfirmations": 3,
+    "deploymentTx": "0xd1e5399817d2872246df50d55109c8b9a40a19af3f56ac96de8104ccce4a9825",
+    "blockNumber": 9
+  },
+  "upgradeHistory": [
+    {
+      "version": "2.0.0",
+      "implementationAddress": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6",
+      "timestamp": "2025-09-11T01:13:14.131Z",
+      "changes": "添加多签钱包管理功能"
+    }
+  ]
+}

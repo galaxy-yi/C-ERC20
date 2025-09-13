@@ -1,0 +1,12 @@
+{
+  "contractAddress": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deploymentTransaction": "0x44d08708393759c1b370ad76526270098f0a45ee768b74ed043cdf43b87ca0f8",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "network": "localhost",
+  "chainId": "1337",
+  "tokenName": "MyToken",
+  "tokenSymbol": "MTK",
+  "tokenDecimals": 18,
+  "initialSupply": 1000000,
+  "deploymentTime": "2025-09-10T13:02:36.163Z"
+}

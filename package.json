@@ -1,0 +1,36 @@
+{
+  "name": "c-erc20",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "node": "npx hardhat node",
+    "clean": "npx hardhat clean",
+    "extract-abi": "node scripts/extract-abi.js",
+    "uniswap:demo": "npx hardhat run scripts/demo-uniswap-flow.js --network sepolia",
+    "uniswap:deploy": "npx hardhat run scripts/deploy-uniswap-pool.js --network sepolia",
+    "uniswap:test": "npx hardhat run scripts/test-uniswap-pool.js --network sepolia",
+    "uniswap:swap": "npx hardhat run scripts/swap-tokens.js --network sepolia"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.4.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "@uniswap/sdk-core": "^7.7.2",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4",
+    "@uniswap/v3-sdk": "^3.25.2"
+  }
+}
